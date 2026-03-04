@@ -1,6 +1,6 @@
 def apple_sharing(n,k):
-  # Your code here
-  return None
+  x = int(k/n)
+  y = k%n
+  return (x, y)
  
-
 print(apple_sharing(6,50))
